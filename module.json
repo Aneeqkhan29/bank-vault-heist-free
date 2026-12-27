@@ -1,0 +1,17 @@
+{
+  "id": "bank-vault-heist-free",
+  "title": "Bank Vault Heist (Free)",
+  "description": "A free fantasy bank heist map with walls, doors and lights, and a complete encounter. One button in the Scenes tab adds the scene and the guide to your world.",
+  "version": "0.9.0",
+  "authors": [{ "name": "peachnick", "url": "https://github.com/Aneeqkhan29" }],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": ["scripts/main.js"],
+  "url": "https://github.com/Aneeqkhan29/bank-vault-heist-free",
+  "manifest": "https://github.com/Aneeqkhan29/bank-vault-heist-free/releases/latest/download/module.json",
+  "download": "https://github.com/Aneeqkhan29/bank-vault-heist-free/releases/download/v0.9.0/bank-vault-heist-free-0.9.0.zip",
+  "readme": "https://github.com/Aneeqkhan29/bank-vault-heist-free#readme",
+  "bugs": "https://github.com/Aneeqkhan29/bank-vault-heist-free/issues"
+}

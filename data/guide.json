@@ -1,0 +1,80 @@
+{
+ "name": "Bank Vault Heist: GM guide",
+ "ownership": {
+  "default": 0
+ },
+ "pages": [
+  {
+   "name": "The map",
+   "type": "text",
+   "sort": 100000,
+   "text": {
+    "format": 1,
+    "content": "<p><em>A complete heist encounter for one evening. For 3 to 5 characters in any d20 fantasy game. Free edition 0.9.0.</em></p>\n<p><img src=\"modules/bank-vault-heist-free/maps/guide-map.webp\"></p>"
+   }
+  },
+  {
+   "name": "The job",
+   "type": "text",
+   "sort": 200000,
+   "text": {
+    "format": 1,
+    "content": "<p>The old mint of Tallowquay is also the town's bank, and it strikes its best coin at midnight. Tonight Mintmaster Corvane Ash will use the <strong>Thirteenth Die</strong>, a small silver stamp. Whoever spends a coin struck with it owes the mint a year of work, and no court will hear the case. Three hundred dockers are to be paid with those coins at dawn.</p>\n<p>Oriel Tamsin cut the die and wishes she had not. She offers the party 100 gold, or a favour from every die-cutter in the city, to <strong>take the die or spoil its face before dawn</strong>. She can tell them two things: the die sits in the vault on a plinth, and the front vault door only opens for the warden's key.</p>"
+   }
+  },
+  {
+   "name": "Running it",
+   "type": "text",
+   "sort": 300000,
+   "text": {
+    "format": 1,
+    "content": "<p>Use <strong>Easy 10, Medium 15, Hard 20</strong> for checks, or your own game's numbers. The guards can use any common guard statistics. One grid square is 5 feet. The numbers below match the map above.</p>\n<p>Start a <strong>Suspicion</strong> count at 0. Add 1 for a failed check that someone could notice, for being seen where guests do not go, or for each long delay (about ten minutes). It drives the evening:</p>\n<table>\n<thead>\n<tr>\n<th>Suspicion</th>\n<th>What the mint does</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>A clerk asks what the party needs and waits for an answer.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Warden Brask leaves her stool and starts to walk between hall and corridor.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>The furnace room door is propped open. Someone is always looking down the corridor.</td>\n</tr>\n<tr>\n<td>4</td>\n<td>The party is politely walked to the street. The die is moved to the mintmaster's house and the job has failed for tonight.</td>\n</tr>\n</tbody>\n</table>\n<p>A fight on the hall floor adds 2 at once. Nobody here wants to die for a coin: at half health a guard gives up or runs.</p>"
+   }
+  },
+  {
+   "name": "The places",
+   "type": "text",
+   "sort": 400000,
+   "text": {
+    "format": 1,
+    "content": "<p><strong>1. Front street.</strong> Damp cobbles, a loaded cart, two lamps by the open door. The watchtower lamp idles over the near end of the street, well short of the door.</p>\n<p><strong>2. Counting hall.</strong> Open to the public until the twelfth bell. Six townsfolk wait to change coin. <strong>Pell Underhay</strong>, a clerk, is forty crowns short in his tally and close to tears. The side doors to 4 and 6 are for staff, closed but not locked.</p>\n<p><strong>3. Vault.</strong> Blue-black stone and a silver star. The die lies on the plinth in the middle. The front door is locked. The porters' hatch on the east side is closed, and its bolt is on the corridor side.</p>\n<p><strong>4. Assay office.</strong> Scales, acids and a warm crucible. The day book on the desk shows a delivery to the vault at the eleventh bell, signed by nobody.</p>\n<p><strong>5. Service corridor.</strong> Handcart, crates and the winch for the service gate. The gate is shut and its winch is chained for the night, so it is not a way out in this encounter.</p>\n<p><strong>6. Furnace room.</strong> Hot, loud and red. <strong>Moth</strong>, the furnace keeper, talks to anyone who will sit down. The iron hatch marked with a gold diamond leads to a crawlway. It comes out at the grate with the same mark in the channel (10).</p>\n<p><strong>7, 8. Service yard and arcade.</strong> Quiet tonight. You can reach the yard from the lane, but the gate stays shut.</p>\n<p><strong>9. Watchtower.</strong> Two guards, 20 feet up. They only see the lit end of the street.</p>\n<p><strong>10. Channel.</strong> A foot of cold water between stone banks. Steps go down at the west end.</p>"
+   }
+  },
+  {
+   "name": "Ways to the die",
+   "type": "text",
+   "sort": 500000,
+   "text": {
+    "format": 1,
+    "content": "<p><strong>Talk your way in.</strong> Warden <strong>Ilvane Brask</strong> believes in rules, and she is angry that the mintmaster skipped tonight's audit.</p>\n<ul>\n<li><em>Pose as auditors.</em> Medium check. Easy if they mention the unsigned delivery in the day book. She opens the front vault door herself and stands in it.</li>\n<li><em>Tell her the truth.</em> Hard check. Easy with proof, such as a coin struck with the die, or Pell's word. She hands over the key and goes home.</li>\n<li><em>Help Pell.</em> Finding his forty crowns takes an Easy search of the hall (they are under the west bench) or an Easy sum. He will walk one character through the assay office as a \"new porter\".</li>\n</ul>\n<p><strong>Find a way in.</strong></p>\n<ul>\n<li><em>Assay office.</em> Slip through the side door while the hall looks elsewhere (Medium), go north into the corridor and open the porters' hatch.</li>\n<li><em>Crawlway.</em> From the channel grate to the furnace room, one at a time, on hands and knees. Moving the grate quietly is a Medium check. Moth is ten feet away and will want to know why. A good story or a warm drink is worth more than a roll.</li>\n</ul>\n<p><strong>At the plinth.</strong> The die is cold and heavier than it looks. Lifting it is easy. Spoiling the face takes a hard tool and a minute of noise, or the furnace and no noise at all. Anyone who holds it hears a clerk's voice counting backwards from three hundred.</p>"
+   }
+  },
+  {
+   "name": "Getting out",
+   "type": "text",
+   "sort": 600000,
+   "text": {
+    "format": 1,
+    "content": "<p>Nobody has noticed anything yet, so the ways in are also the ways out: the front door with a calm face (Easy, or Medium if the die is under a coat), or the crawlway and the channel. If Suspicion is 3, Brask stops the party in the hall and asks to see their hands. Let them talk.</p>"
+   }
+  },
+  {
+   "name": "How it ends",
+   "type": "text",
+   "sort": 700000,
+   "text": {
+    "format": 1,
+    "content": "<ul>\n<li><strong>The die is gone.</strong> Ash pays the dockers in plain silver. Oriel keeps her promise. Ash offers a reward for the thieves and never says what was stolen.</li>\n<li><strong>The die is spoiled but left behind.</strong> The mint strikes three hundred blank coins at midnight. The dockers laugh about it for years.</li>\n<li><strong>The party spoke to Brask.</strong> The mint has a new warden's rule by morning, and the party has a friend with keys.</li>\n<li><strong>The job fails.</strong> The coins go out at dawn. Someone the party likes is among the three hundred. That is the next adventure.</li>\n</ul>"
+   }
+  },
+  {
+   "name": "Using the map",
+   "type": "text",
+   "sort": 800000,
+   "text": {
+    "format": 1,
+    "content": "<p>Walls, doors and lamps are in place. Drop your own tokens and turn on their vision, because the scene is dark for a token without it.</p><p>The hatch and the grate are not linked for you. Drag a token from one gold diamond to the other when somebody crawls through.</p><p>To open the vault for the warden, right-click the front vault door to unlock it.</p><p><em>This pack has not been playtested with a live group yet. Read it once before you run it.</em></p>"
+   }
+  }
+ ]
+}
