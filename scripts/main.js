@@ -17,6 +17,7 @@ async function addHeist() {
     // In a world without scenes, Foundry opens the new one by itself.
     if (!scene.isView) await scene.view();
     journal.sheet.render(true);
+    ui.notifications.info("Bank Vault Heist is ready.");
   } catch (err) {
     console.error(`${ID} |`, err);
     ui.notifications.error(`Bank Vault Heist: ${err.message}`);
@@ -31,8 +32,7 @@ Hooks.on("renderSceneDirectory", (app, element) => {
   row.className = `header-actions action-buttons flexrow ${ID}`;
   const button = document.createElement("button");
   button.type = "button";
-  button.innerHTML = '<i class="fa-solid fa-vault" inert></i> <span>Add Bank Vault Heist</span>';
-  button.dataset.tooltip = "Adds the bank map and its guide, or opens them if you already have them";
+  button.innerHTML = '<i class="fa-solid fa-vault" inert></i> <span>Open Bank Vault Heist</span>';
   button.addEventListener("click", addHeist);
   row.append(button);
   element.querySelector(".directory-header .header-actions")?.after(row);

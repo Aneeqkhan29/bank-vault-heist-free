@@ -1,3 +1,9 @@
+# 0.9.1
+
+- New GM guide
+- New name for the button, and a message when the scene is ready
+- The map, walls, doors and lights are the same as in 0.9.0. A guide you already have in your world stays as it is
+
 # 0.9.0
 
 First release of the free Bank Vault Heist.
