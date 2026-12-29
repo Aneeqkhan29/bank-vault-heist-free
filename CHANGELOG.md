@@ -1,3 +1,7 @@
+# 0.9.2
+
+- The project moved to a new GitHub address: github.com/NovaScriptsVTT. All links are updated. Nothing else changed.
+
 # 0.9.1
 
 - New GM guide

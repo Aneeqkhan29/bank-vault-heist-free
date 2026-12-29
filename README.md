@@ -9,7 +9,7 @@ Bank Vault Heist is a map of a fantasy bank for Foundry. A GM can run a short he
 1. In Foundry, open Add-on Modules and click Install Module.
 2. Paste this manifest URL and click Install:
 
-   `https://github.com/Aneeqkhan29/bank-vault-heist-free/releases/latest/download/module.json`
+   `https://github.com/NovaScriptsVTT/bank-vault-heist-free/releases/latest/download/module.json`
 3. Open your world and enable **Bank Vault Heist** under Manage Modules.
 4. Open the Scenes tab and click **Open Bank Vault Heist**.
 
@@ -33,7 +33,7 @@ What a player sees:
 
 ## Other tabletops
 
-Download `Bank-Vault-Heist-other-tabletops` from the [latest release](https://github.com/Aneeqkhan29/bank-vault-heist-free/releases/latest). It has the map with and without a grid (4096 × 3072 pixels), a GM guide with a different, longer story as a PDF, and a Foundry scene file for setting it up by hand.
+Download `Bank-Vault-Heist-other-tabletops` from the [latest release](https://github.com/NovaScriptsVTT/bank-vault-heist-free/releases/latest). It has the map with and without a grid (4096 × 3072 pixels), a GM guide with a different, longer story as a PDF, and a Foundry scene file for setting it up by hand.
 
 ## The member edition
 
